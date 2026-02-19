@@ -30,7 +30,7 @@ public class ReactiveSource {
                 new User(3, "Bob Johnson", "bob@example.com"),
                 new User(4, "Alice Williams", "alice@example.com"),
                 new User(5, "Charlie Brown", "charlie@example.com")
-        }).delayElements(Duration.ofSeconds(2));
+        }).delayElements(Duration.ofSeconds(3));
     }
 
 }
